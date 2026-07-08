@@ -1,0 +1,607 @@
+/* OFFERS PAGE HERO */
+
+.offers-hero {
+    padding: 60px 0 60px;
+
+    background:
+        linear-gradient(
+            90deg,
+            #F43F5E 0%,
+            #FF5A00 100%
+        );
+}
+
+.offers-hero-content {
+    text-align: center;
+}
+
+/* BADGE */
+
+.offers-badge {
+    width: fit-content;
+    height: 40px;
+
+    padding: 0 18px;
+
+    margin: 0 auto 30px;
+
+    border-radius: 999px;
+
+    background: rgba(255,255,255,0.18);
+
+    backdrop-filter: blur(8px);
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: white;
+
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.offers-badge svg {
+    font-size: 16px;
+    font-weight: 100;
+}
+
+/* TITLE */
+
+.offers-hero-title {
+    color: white;
+
+    font-size: 50px;
+    font-weight: 700;
+}
+
+/* TEXT */
+
+.offers-hero-text {
+    max-width: 650px;
+
+    margin: 10px auto 0;
+
+    color: rgba(255,255,255,0.92);
+
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+/* OFFERS LIST */
+
+.offers-list {
+    padding: 70px 0 100px;
+
+    background: #ffffff;
+}
+
+/* GRID */
+
+.offers-grid-page {
+     display: flex;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+
+    gap: 30px;
+
+}
+
+/* CARD */
+
+.offer-tour-card {
+    background: white;
+
+    border: 1px solid var(--border);
+    border-radius: 22px;
+
+    max-width: 400px;
+
+    overflow: hidden;
+
+    box-shadow: var(--shadow-sm);
+
+    transition: var(--transition);
+}
+
+.offer-tour-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow: var(--shadow-md);
+}
+
+/* IMAGE */
+
+.offer-tour-image-wrapper {
+    position: relative;
+
+    height: 295px;
+
+    overflow: hidden;
+}
+
+.offer-tour-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+
+    transition: 0.5s;
+}
+
+.offer-tour-card:hover .offer-tour-image {
+    transform: scale(1.05);
+}
+
+/* LIMITED BADGE */
+
+.limited-badge {
+    position: absolute;
+
+    top: 16px;
+    left: 16px;
+
+    height: 30px;
+
+    padding: 0 12px;
+
+    border-radius: 999px;
+
+    background: rgba(0,0,0,0.78);
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: white;
+
+    font-size: 12px;
+    font-weight: 500;
+
+    backdrop-filter: blur(10px);
+}
+
+.limited-badge svg {
+    font-size: 12px;
+}
+
+/* DISCOUNT */
+
+.discount-badge {
+    position: absolute;
+
+    top: 16px;
+    right: 16px;
+
+    height: 42px;
+    min-width: 82px;
+
+    padding: 0 18px;
+
+    border-radius: 999px;
+
+    background: #FF5A5F;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: white;
+
+    font-size: 18px;
+    font-weight: 600;
+}
+
+/* CATEGORY */
+
+.tour-type-badge {
+    position: absolute;
+
+    left: 20px;
+    bottom: 20px;
+
+    background: rgba(255,255,255,0.96);
+
+    padding: 4px 12px;
+
+    border-radius: 999px;
+
+    color: var(--foreground);
+
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* CONTENT */
+
+.offer-tour-content {
+    padding: 30px;
+}
+
+.offer-tour-location {
+    color: var(--muted-foreground);
+
+    font-size: 13px;
+}
+
+.offer-tour-title {
+    margin-top: 8px;
+
+    color: var(--foreground);
+
+    font-size: 20px;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.offer-tour-description {
+    margin-top: 8px;
+
+    color: var(--muted-foreground);
+
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+/* INFO */
+
+.offer-tour-info {
+    margin-top: 16px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.offer-tour-info span {
+    height: 30px;
+
+    padding: 0 10px;
+
+    border-radius: 10px;
+
+    background: #F1F5F9;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    color: #64748B;
+
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.offer-tour-info i {
+    color: #7C3AED;
+}
+
+/* RATING */
+
+.offer-tour-rating {
+    margin-top: 24px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.offer-tour-rating i {
+    color: #FACC15;
+
+    font-size: 16px;
+}
+
+.offer-tour-rating span {
+    color: var(--foreground);
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.offer-tour-rating small {
+    color: var(--muted-foreground);
+
+    font-size: 14px;
+}
+
+/* DIVIDER */
+
+.offer-divider {
+    width: 100%;
+    height: 1px;
+
+    margin: 20px 0;
+
+    background: var(--border);
+}
+
+/* PRICE */
+
+.offer-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.offer-price-box {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.offer-price {
+    color: var(--primary);
+
+    font-size: 30px;
+    font-weight: 800;
+}
+
+.offer-old-price {
+    color: #94A3B8;
+
+    font-size: 18px;
+
+    text-decoration: line-through;
+}
+
+/* SAVE */
+
+.offer-save {
+    margin-top: 10px;
+
+    color: #FF3B30;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* NOTE */
+
+.offer-note {
+    margin-top: 8px;
+
+    color: #64748B;
+
+    font-size: 13px;
+}
+
+/* CTA SECTION */
+
+.offers-cta {
+    padding: 20px 0 100px;
+}
+
+/* BOX */
+
+.offers-cta-box {
+    padding: 60px 40px;
+
+    border-radius: 28px;
+
+    max-width: 1220px;
+
+    margin: 0 auto;
+
+    background:
+        linear-gradient(
+            90deg,
+            #0E7AC4 0%,
+            #18A0DB 100%
+        );
+
+    text-align: center;
+}
+
+/* TITLE */
+
+.offers-cta-title {
+    color: white;
+
+    font-size: 32px;
+    font-weight: 600;
+
+    
+}
+
+/* TEXT */
+
+.offers-cta-text {
+    max-width: 600px;
+
+    margin: 10px auto 0;
+
+    color: rgba(255,255,255,0.92);
+
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+/* BUTTONS */
+
+.offers-cta-buttons {
+    margin-top: 40px;
+
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+/* BTN */
+
+.offers-cta-btn {
+    height: 68px;
+
+    padding: 0 36px;
+
+    border-radius: 18px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+/* PRIMARY */
+
+.primary-btn {
+    background: white;
+
+    color: var(--primary);
+
+
+    height: 50px;
+
+    padding: 0 24px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+}
+
+/* SECONDARY */
+
+.secondary-btn {
+    border: 2px solid rgba(255,255,255,0.9);
+
+    color: white;
+
+    height: 50px;
+
+    padding: 0 24px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    transition: var(--transition);
+}
+
+.secondary-btn:hover {
+    background: rgba(255,255,255,0.1);
+}
+
+/* BENEFITS */
+
+.offers-benefits {
+    padding: 0 0 70px;
+}
+
+/* GRID */
+
+.offers-benefits-grid {
+    display: flex;
+    justify-content: center;
+
+    gap: 26px;
+}
+
+/* CARD */
+
+.benefit-card {
+    padding: 24px 18px;
+
+   max-width: 390px;
+
+    border: 1px solid var(--border);
+    border-radius: 16px;
+
+    background: white;
+
+    text-align: center;
+
+    transition: var(--transition);
+}
+
+.benefit-card:hover {
+    transform: translateY(-3px);
+
+    box-shadow: var(--shadow-sm);
+}
+
+/* ICON */
+
+.benefit-icon {
+    width: 48px;
+    height: 48px;
+
+    margin: 0 auto 18px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.benefit-icon i {
+    font-size: 18px;
+}
+
+/* COLORS */
+
+.red-icon {
+    background: #FEECEC;
+}
+
+.red-icon i {
+    color: #FF4D4F;
+}
+
+.blue-icon {
+    background: #EAF4FB;
+}
+
+.blue-icon i {
+    color: #0E7AC4;
+}
+
+.green-icon {
+    background: #E9F8EE;
+}
+
+.green-icon i {
+    color: #22C55E;
+}
+
+/* TITLE */
+
+.benefit-title {
+    color: var(--foreground);
+
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* TEXT */
+
+.benefit-text {
+    margin-top: 10px;
+
+    color: var(--muted-foreground);
+
+    font-size: 13px;
+    line-height: 1.6;
+}

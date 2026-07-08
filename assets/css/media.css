@@ -1,0 +1,165 @@
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+    .hero-title {
+        font-size: 70px;
+    }
+
+    .search-input-wrapper {
+        width: 560px;
+    }
+
+}
+
+@media (max-width: 992px) {
+
+    .nav {
+        display: none;
+    }
+
+    .hero-title {
+        font-size: 58px;
+    }
+
+    .hero-subtitle {
+        font-size: 21px;
+    }
+
+    .search-form {
+        flex-direction: column;
+    }
+
+    .search-input-wrapper {
+        width: 100%;
+        max-width: 620px;
+    }
+
+    .search-btn {
+        width: 100%;
+        max-width: 620px;
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .header {
+        height: auto;
+        padding: 18px 0;
+    }
+
+    .header-wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .hero {
+        min-height: 100vh;
+        padding: 80px 0;
+    }
+
+    .hero-content {
+        margin-top: 0;
+    }
+
+    .hero-title {
+        font-size: 46px;
+        letter-spacing: -2px;
+    }
+
+    .hero-subtitle {
+        font-size: 18px;
+    }
+
+}
+
+@media (max-width: 480px) {
+
+    .container {
+        padding: 0 18px;
+    }
+
+    .logo-text {
+        font-size: 18px;
+    }
+
+    .hero-title {
+        font-size: 38px;
+    }
+
+    .search-input {
+        font-size: 17px;
+    }
+
+    .search-btn {
+        font-size: 17px;
+    }
+
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 992px) {
+
+    .advantages-wrapper {
+        flex-direction: column;
+        gap: 60px;
+    }
+
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1200px) {
+
+    .offers-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 768px) {
+
+    .section-top {
+        flex-direction: column;
+        gap: 24px;
+    }
+
+    .offers-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .section-title {
+        font-size: 36px;
+    }
+
+    .section-subtitle {
+        font-size: 18px;
+    }
+
+    .offer-title {
+        font-size: 30px;
+    }
+
+    .offer-price {
+        font-size: 32px;
+    }
+
+}
+
+.offer-card-link{
+    text-decoration:none;
+    color:inherit;
+    display:block;
+}
+
+.offer-card-link .offer-card{
+    transition:.3s;
+}
+
+.offer-card-link:hover .offer-card{
+    transform:translateY(-6px);
+    box-shadow:0 20px 40px rgba(0,0,0,.12);
+}
